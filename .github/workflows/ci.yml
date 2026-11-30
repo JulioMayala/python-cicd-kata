@@ -1,7 +1,6 @@
 name: Code Safety
 
 on:
-  push:
   pull_request:
     branches:
       - main
