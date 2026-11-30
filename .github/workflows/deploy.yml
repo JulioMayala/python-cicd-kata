@@ -48,7 +48,7 @@ jobs:
     steps:
       - name: Solicitar el despliegue en Render
         env:
-          HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
+          HOOK: ${{ secrets.RENDER_HOOK }}
           IMG: ghcr.io/juliomayala/python-cicd-kata:${{ github.sha }}
         run: |
           curl --fail --silent --show-error --get \
